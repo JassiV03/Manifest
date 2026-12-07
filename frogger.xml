@@ -1,8 +1,8 @@
 <manifest>
     <remote name="froggerspace" fetch="https://github.com/FroggerSpace/" />
-    <remote name="jashkirat" fetch="https://github.com/Jashkirat/" />
+    <remote name="jassiv03" fetch="https://github.com/JassiV03/" />
 
-    <project path="device/nothing/frogger" name="android_device_nothing_frogger" remote="jashkirat" revision="infinity" />
+    <project path="device/nothing/frogger" name="android_device_nothing_frogger" remote="jassiv03" revision="infinity" />
 
     <project path="kernel/nothing/sm7635" name="android_kernel_nothing_sm7635" remote="froggerspace" revision="6.1/lineage-24.0" />
 
